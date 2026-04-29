@@ -1,0 +1,147 @@
+/* Configurações Globais */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    background-color: #18181b; /* zinc-900 */
+    color: #f4f4f5; /* zinc-100 */
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    min-height: 100vh;
+}
+
+
+ 
+/* Container Principal */
+.cadastro {
+    background-color: #27272a; /* zinc-800 */
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 42rem;
+    border: 1px solid #3f3f46; /* zinc-700 */
+    min-width: 0;
+}
+
+.cadastro--pagina {
+    max-width: 75rem;
+}
+ 
+/* Cabeçalho */
+.titulo {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+ 
+.logo {
+    display: inline;
+}
+
+.logo__img,
+.titulo .logo img {
+    width: min(200px, 55vw);
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    vertical-align: middle;
+}
+ 
+.titulo h1 {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: #ea580c; /* orange-600 */
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+}
+ 
+.titulo p {
+    color: #a1a1aa; /* zinc-400 */
+}
+ 
+/* Grid do Formulário */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+ 
+.duas-colunas {
+    grid-column: span 2 / span 2;
+}
+ 
+ 
+ 
+/* Campos de Input */
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+ 
+.campo label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #d4d4d8; /* zinc-300 */
+}
+ 
+.campo input,
+.campo select {
+    background-color: #3f3f46; /* zinc-700 */
+    border: 1px solid #52525b; /* zinc-600 */
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+    color: #f4f4f5;
+    transition: all 0.2s;
+}
+ 
+.campo input:focus,
+.campo select:focus {
+    outline: none;
+    border-color: #ea580c;
+    box-shadow: 0 0 0 2px rgba(234, 88, 12, 0.5);
+}
+ 
+/* Estilização extra para o Select (remover seta padrão) */
+.campo select {
+    cursor: pointer;
+    appearance: none;
+   
+    padding-right: 2.5rem;
+}
+ 
+/* Botão de Envio */
+.botao {
+    width: 100%;
+    background-color: #ea580c; /* orange-600 */
+    color: white;
+    font-weight: 700;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    border: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: all 0.2s;
+    margin-top: 1rem;
+}
+ 
+.botao:hover {
+    background-color: #f97316; /* orange-500 */
+}
+
+
+
+
+
+
+

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Aluno | Espaço Fit</title>
+    <link rel="stylesheet" href="css/registro_teste.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="pagina-cadastro-teste">
+
+    <main class="cadastro-layout">
+        <header class="header-principal">
+            <img src="img/pagina/Logo - Espaço fit.png" alt="Logo" class="logo-topo">
+            <div class="header-textos">
+                <h1>Finalize seu Cadastro</h1>
+                <p>Falta pouco para você começar sua jornada na Espaço Fit.</p>
+            </div>
+        </header>
+
+        <div class="conteudo-dual">
+            <section class="coluna-formulario">
+                <div class="card-pessoal">
+                    <h3 class="sessao-titulo"><i class="fa-solid fa-user"></i> Dados Pessoais</h3>
+                    <form id="formulario-contato">
+                        <div class="campo-grupo">
+                            <div class="campo">
+                                <label>Nome Completo</label>
+                                <input type="text" id="nome" placeholder="Ex: João Silva" required>
+                            </div>
+                            <div class="campo">
+                                <label>E-mail</label>
+                                <input type="email" id="email" placeholder="joao@email.com" required>
+                            </div>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <div class="campo">
+                                <label>Telefone</label>
+                                <input type="tel" id="telefone" placeholder="(11) 99999-9999">
+                            </div>
+                            <div class="campo">
+                                <label>Plano de Interesse</label>
+                                <select id="plano" required>
+                                    <option value="" disabled selected>Selecione um plano</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <label>Observações</label>
+                            <textarea id="mensagem" rows="4"
+                                placeholder="Alguma condição médica ou objetivo específico?"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-enviar" id="botao">CONFIRMAR E ADERIR</button>
+                    </form>
+                </div>
+            </section>
+
+            <aside class="coluna-resumo">
+                <div class="resumo-container">
+                    <h2 class="resumo-titulo">Detalhes da compra</h2>
+
+                    <div class="cartao-unidade">
+                        <p class="unidade-nome">Unidade Selecionada</p>
+                        <p class="unidade-end">Carregando endereço...</p>
+                    </div>
+
+                    <div class="card-plano-selecionado">
+                        <div class="plano-tag" id="detalhes-plano-nome">Aguardando Seleção</div>
+                        <div class="plano-corpo">
+                            
+                            <p id="detalhes-plano-desc"></p>
+                        </div>
+                    </div>
+
+                    <div class="tabela-precos">
+                        <div class="preco-linha">
+                            <span><strong id="label-fidelidade">1ª Mensalidade</strong><br><small>Desconto aplicado</small></span>
+                            <span class="valor-destaque">R$ 0,00</span>
+                        </div>
+                        <div class="preco-linha">
+                            <span><strong>Mensalidades</strong></span>
+                            <span class="valor-normal">R$ 159,90/mês</span>
+                        </div>
+                        <hr class="divisor-resumo">
+                        <div class="preco-linha">
+                            <span><strong>Taxa de adesão</strong></span>
+                            <span class="valor-normal">R$ 39,90</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <script src="js/Registro_teste.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,158 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1100px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    font-weight: 900;
+    margin-bottom: 40px;
+}
+
+
+.card-flex {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    
+    margin-bottom: 40px;
+}
+
+/* Estilo Base do Card */
+.card {
+    background: #FFFFFF;
+    border: 1px solid #e0e0e0;
+    border-radius: 15px;
+    padding: 30px 25px;
+    width: 320px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+/* Cabeçalho do Card */
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.card-header label {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.card-header input[type="radio"]:checked + label {
+    color: purple; /* Muda a cor do texto do plano selecionado */
+}
+
+/* Se você quer que o CARD inteiro mude a borda quando o rádio for clicado: */
+.card:has(input[type="radio"]:checked) {
+    border: 3px solid purple;
+    background-color: rgba(255, 184, 0, 0.05); /* Um fundo leve para destacar */
+}
+
+.descricao {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    min-height: 60px;
+}
+
+
+.card ul.detalhe {
+    min-height: 100px; /* Garante que os cards tenham a mesma altura mesmo com menos itens */
+    text-align: left;
+    padding-left: 10px;
+    
+}
+
+.card ul.detalhe li {
+    line-height: 1.2;
+    
+}
+
+
+/* Preços */
+.area-preco {
+    margin-bottom: 20px;
+}
+
+.area-preco p{
+    margin-bottom: 20px;
+}
+
+.preco-antigo {
+    text-decoration: line-through;
+    font-size: 0.85rem;
+    color: #999;
+}
+
+.olha-o-preco {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.valor {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #000;
+}
+
+
+
+.desconto {
+    color: #2ECC71;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.subtexto {
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+/* Listagem e Botões */
+.detalhe {
+    list-style: none;
+    padding: 0;
+    font-size: 0.85rem;
+    margin-bottom: 30px;
+}
+
+.detalhe li { margin-bottom: 8px; }
+
+
+
+
+/* Botões Inferiores */
+
+
+.botao {
+    background: orangered;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 350px;
+    color: #f9f9f9;
+}

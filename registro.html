@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Aluno - Academia</title>
+    <link rel="stylesheet" href="css/registro.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+ 
+    <div class="cadastro">
+        <div class="titulo">
+            <div class="logo">
+                <a href="#"><img src="img/pagina/Logo - Espaço fit.png" alt="logo"></a>
+            </div>
+            <h1>Cadastro de Aluno</h1>
+            <p>Preencha os dados abaixo para registrar o novo aluno</p>
+        </div>
+ 
+        <form id="cadastroAluno" class="grid" onsubmit="return false">
+            <!-- Nome -->
+            <div class="campo duas-colunas" >
+                <label for="nome">Nome Completo</label>
+                <input type="text" id="nome" name="nome" required placeholder="Digite o nome do aluno">
+            </div>
+ 
+            <!-- E-mail -->
+            <div class="campo">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required placeholder="aluno@email.com">
+            </div>
+            
+            <!-- Senha -->
+            <div class="campo">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" required placeholder="Digite uma senha">
+            </div>
+
+            <!-- CPF -->
+            <div class="campo">
+                <label for="cpf">CPF</label>
+                <input type="text" id="cpf" name="cpf" required placeholder="000.000.000-00">
+            </div>
+ 
+            <!-- RG -->
+            <div class="campo">
+                <label for="rg">RG</label>
+                <input type="text" id="rg" name="rg" required placeholder="00.000.000-0">
+            </div>
+
+ 
+            <!-- Endereço (Full Width) -->
+            <div class="campo duas-colunas">
+                <label for="endereco">Endereço Completo</label>
+                <input type="text" id="endereco" name="endereco" required placeholder="Rua, Número, Bairro, Cidade">
+            </div>
+ 
+             <!-- Telefone -->
+            <div class="campo">
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" name="telefone" required placeholder="(00) 00000-0000">
+            </div>
+
+            <!-- Sexo -->
+            <div class="campo">
+                <label for="sexo">Sexo</label>
+                <select id="sexo" name="sexo" required>
+                    <option value="" disabled selected>Selecione</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                    <option value="outro">Outro</option>
+                </select>
+            </div>
+ 
+            <!-- Data de Nascimento -->
+            <div class="campo">
+                <label for="data-nascimento">Data de Nascimento</label>
+                <input type="date" id="data-nascimento" name="data-nascimento" required>
+            </div>
+ 
+            <!-- Objetivo -->
+            <div class="campo">
+                <label for="objetivo">Objetivo</label>
+                <select name="objetivo" id="objetivo">
+                    <option value="" disabled selected>Seu Objetivo</option>
+                </select>
+            </div>
+ 
+            
+ 
+            <!-- Submit Button (Full Width) -->
+            <div class="duas-colunas">
+                <button type="submit" class="botao" id="botao" >
+                    Finalizar Cadastro
+                </button>
+            </div>
+        </form>
+    </div>
+ 
+
+
+
+   <script src="js/Registro.js"></script>
+ 
+</body>
+</html>
+ 
+ 
+ 

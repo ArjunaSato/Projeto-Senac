@@ -1,0 +1,1292 @@
+/* Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+/* configuração do corpo do site como cor de fundo e fonte */
+body {
+    background-color: #ffffff; /*Fundo: Sobre nós, unidades, planos e "loja"*/
+    color: #000000; 
+    line-height: 1.6;
+}
+
+
+
+/* configurando o tamanho, margem e o espaçamento dos containers que será o corpo de cada seção */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    
+}
+
+/* Espaçamento vertical das seções */
+section {
+    padding: 170px 0;
+}
+
+/* centralizando o texto e a margem inferior do corpo do titulo<h2> e parágrafo <p> de cada seção */
+.seçãoTitulo {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/* Estilizando os titulos das seções <h2> inserindo o tamanho e cor da fonte, espaçamento da margem inferior entre 
+ o <h2> e o <p> e deixar alinhado em bloco ou lado a lado  */
+.seçãoTitulo h2 {
+    font-size: 2.5rem;
+    color: #000000;
+    margin-bottom: 10px;
+    position: relative;
+    display: inline-block;
+}
+
+/* e inserindo o efeito ao passar o curso do mouse sendo o after para indicar 
+ o movimento depois ou para frente, sendo o content como um comentario vazio 
+ preenchido com o fundo de cor roxo com a altura de 3pixel e o tranlate para deixar centralizado 
+ e ajustando a posição com left e bottom e o width para definir o tamanho do traço roxo   */
+.seçãoTitulo h2::after {
+    content: '';
+    position: absolute;
+    width: 50px;
+    height: 3px;
+    background-color: #FF6B00;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* inserindo cor e tamanho dos paragrafos de cada seção */
+.seçãoTitulo p {
+    color: #000000;
+    font-size: 1.1rem;
+}
+
+/* Estilizando todos os botões  */
+.botão{
+    display: inline-block;
+    background-color: #FF6B00;
+    color: #ffffff;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase; /* utilizado para transformar todas as letras em maiúscula*/
+    transition: all 0.3s ease;  /* irá transacionar  todas as tags em 3 segundo no efeito hover abaixo*/
+    border: none;
+    cursor: pointer;
+}
+
+/* Efeito hover -> ao passar o mouse sobre o elemento */
+.botão:hover{
+    background-color: #6f45b9;
+    transform: translateY(-3px); /* tranform permiter transforma os elemento em 3d como também mover, rotacionar e escalar, e translate é para movimentar no horintal(X) ou vertical(Y), sendo o -3px para movimentar para cima */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ===========================================header========================================== */
+/* Cabeçaho ou área do menu onde está inserindo a cor de fundo branco com rgba, sendo o a alpha para medir a opacidade da cor */
+/* utilizando o position fixed + z-index para manter o menu ou o cabeçaho fixo enquanto scrolla a pagina */
+header {
+   
+    background-color: rgba(0, 0, 0, 0.95);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 10px 0;
+    height: 20vh;
+    
+}
+
+/* Ajustando o container do cabeçalho que já esta estilizado, mas para adicionar um diplay para organizar a area do menu com o logo */
+/* header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    
+} */
+
+.menu-logo{
+    display: flex;
+    align-items: center;
+    gap: 15%;
+    white-space: nowrap;
+}
+
+/* Ajustando a logo da academia, estilizando e organizando o <h1> e o <span> */
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 25%;
+    height: 20vh;
+    position: relative;
+    top: -50px;
+    left: -80px;
+    padding-top: 15px; /* Ajuste o valor conforme necessário */
+}
+
+.logo img{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+/* Adicionando a imagem da logo */
+/* .logo {
+    background-image: url(1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    margin-bottom: 15px;
+    width: 23%;
+    height: 100px;
+} */
+
+
+/* ============= Menu============ */
+/* ajustando o campo li através do ul e retirando os pontos atrás do li */
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+/* Ajustando a margem esquerda do li */
+nav ul li {
+    margin-left: 30px;
+}
+
+/* Estilizando o link ou href ancora do menu  inserindo a transição a cor da fonte*/
+nav ul li a {
+    color: #ffff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: color 0.3s;
+    position: relative;
+}
+
+/* o efeito hover, ao passar o mouse sobre o elemento muda a cor */
+nav ul li a:hover{
+    color: #FF6B00;
+}
+
+/* utilizando essa configuração para a transação da linha abaixo do widht 0 á 100% */
+nav ul li a::after {
+    content: ''; /* comentario em vazio*/
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    background-color: #FF6B00;
+    bottom: -5px; /* deixar na bosição de underline*/
+    left: 0;
+    transition: width 0.3s;
+}
+
+/* o hover e after para fazer o movimento preenchendo o width do content em 100% com o preenchimneto de fundo roxa */
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+
+/* organizando os botões alinhados lado a lado utilizando o flex-end para ficar no final ou na direita 
+ e utilizando o padding verticao para ficar mais a frente e 1% de vão entre um botão e outro */
+.area-login{
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    justify-content: flex-end;
+    gap: 2%;
+}
+
+.area-login a{
+    text-decoration: none;
+    color: #FF6B00;
+   display: flex;
+   text-align: center;
+   padding: 0 5px;
+   font-size: 8pt;
+    
+}
+
+.area-login a button{
+    margin-left: 50px;
+}
+
+.area-login i{
+    font-size: 24pt;
+    
+    color: #FF6B00;
+
+    
+}
+
+
+
+
+
+/* =================================== Home ================================ */
+/* Ajustando a area do home como fundo, tamanho,alinhamento e espaçamento */
+/* Layout do Dashboard */
+.grid-perfil {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr; /* Dados na esquerda, Tabela na direita */
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.perfil-header img{
+    width: 450px;
+    height: 250px;
+}
+
+.card-perfil, .card-avaliacao, .card-horarios {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* Estilo da Avaliação Física */
+.card-titulo {
+    border-bottom: 2px solid #f1f1f1;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.detalhes-medidas h5 {
+    margin: 20px 0 10px;
+    color: #6f45b9;
+    border-left: 4px solid #FF6B00;
+    padding-left: 10px;
+}
+
+.detalhes-medidas ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: 0.9rem;
+}
+
+.personal-info {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px dashed #ddd;
+    font-size: 0.95rem;
+}
+
+/* Ajuste na tabela para caber no card */
+.card-horarios .tabela-horarios {
+    margin-top: 15px;
+    font-size: 0.85rem;
+}
+
+/* Customização da Tabela de Horários */
+.tabela-horarios {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 5px; /* Espaço entre as células para efeito de 'cards' */
+    margin-top: 20px;
+}
+
+.tabela-horarios th {
+    background-color: #000;
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+.tabela-horarios td {
+    text-align: center;
+    padding: 15px 10px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #444;
+    transition: all 0.3s ease;
+}
+
+/* Efeito ao passar o mouse na célula */
+.tabela-horarios td:hover {
+    transform: scale(1.05);
+    filter: brightness(0.9);
+    cursor: default;
+}
+
+/* Estilo para a coluna de hora */
+.tabela-horarios td.hora {
+    background-color: #f1f1f1;
+    color: #000;
+    font-size: 0.85rem;
+}
+
+/* Cores por Modalidade (Combinando com seu tema) */
+.aula-musculacao {
+    
+    /* border-left: 5px solid #FF6B00; Laranja da sua logo */
+    color: #FF6B00 !important;
+}
+
+.aula-crossfit {
+    /* border-left: 5px solid #6f45b9; Roxo dos seus botões */
+    color: #6f45b9 !important;
+}
+
+.aula-pilates {
+    /* border-left: 5px solid #4CAF50; */
+    color: #4CAF50 !important;
+}
+
+.aula-zumba {
+    /* border-left: 5px solid #E91E63; */
+    color: #E91E63 !important;
+}
+
+.aula-cardio {
+    /* border-left: 5px solid #2196F3; */
+    color: #2196F3 !important;
+}
+
+/* Responsividade da Tabela dentro do Card */
+.tabela-responsiva {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #FF6B00 #eee;
+}
+
+/* ========================================== Sobre ========================================== */
+/* ajustando e alinhando os objetos assim como espaçamento entre os objetos e a assimetria entre os objetos */
+.sobre-content {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+/* --------------- Imagem ------------------- */
+/* ocupando 1 espaço */
+.sobre-img {
+    flex: 1;
+}
+
+.sobre-img img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ----------------- Texto ------------------- */
+/* ocupando 1 espaço */
+.sobre-text {
+    flex: 1;
+}
+
+.sobre-text h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.sobre-text p {
+    margin-bottom: 20px;
+    color: #808080;
+}   
+
+/* --------------- Caracteristicas --------------- */
+/* Ajustando as caracteristicas */
+.caracteristicas {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+/* centralizando os textos e ajustando os espaçamento */
+.caracteristica {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Estilizando os icone da caracteristica */
+.caracteristica i {
+    font-size: 2.5rem;
+    color: #483364;
+    margin-bottom: 15px;
+}
+
+/* estilizando o tamando e a cor to titulo 4 */
+.caracteristica h4 {
+    font-size: 1.1rem;
+    color: #000000;
+}
+
+/* ================================== Serviços =========================== */
+/*  colocando a cor do fundo da seção serviços */
+.servicos {
+    background-color: #f1f1f1;
+}
+
+/* insiro o diplay grid para utilizar o efeito grid-template-colums  e o vão(gap) ou espaçamento */
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(382px, 1fr ));
+                                /* o auto-fit= é para ocupar todo espaço disponivel e o que não for ocupado ficara zero largura
+                                 1fr significa 1 fração, dividir o espaço entre as caixaSs */
+    gap: 50px;
+}
+
+
+/*  ------------------------------- caixaSs --------------------- */
+/* Estilizando as caixaSs com cor de fundo e sombra */
+.caixaS {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* efeito hover - ao passar o mouse o sombra aumenta */
+.caixaS:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/*  Ajustando os icones da caixaS */
+.caixaS .icone {
+    width: 80px;
+    height: 80px;
+    background-color: #ff57221a;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+/* Mudando a cor do icone */
+.caixaS .icone i {
+    font-size: 2rem;
+    color: #6f45b9;
+}
+
+/* Estilizando o titulo h3 como margem superior, tamanho e a cor */
+.caixaS h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #000000;
+}
+
+.caixaS p {
+    color: #808080;
+}
+
+/* ================================== Unidades ================================== */
+.unidade {
+    background-color: #e9e9e9;
+}
+ 
+.unidades-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+ 
+.caixaU {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    padding-bottom: 25px;
+    transition: transform 0.3s;
+}
+ 
+.caixaU:hover {
+    transform: translateY(-10px);
+}
+ 
+.unidade-img {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+ 
+.unidade-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+ 
+.caixaU:hover .unidade-img img {
+    transform: scale(1.1);
+}
+ 
+.caixaU h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #000;
+}
+ 
+.caixaU p {
+    color: #666;
+    margin-bottom: 20px;
+    padding: 0 15px;
+}
+ 
+.botão-link {
+    color: #6f45b9;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #6f45b9;
+    padding: 8px 20px;
+    border-radius: 20px;
+    transition: all 0.3s;
+    display: inline-block;
+}
+ 
+.botão-link:hover {
+    background-color: #6f45b9;
+    color: #fff;
+}
+
+/* ========================================== Planos ========================================== */
+
+.planos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+/* ------------caixaP--------------- */
+
+/* inserindo a cor de fundo branco e colocando sombra para o efeito hover */
+.caixaP {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.caixaP:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* inserindo a borda roxa para destacar somente a caixa do meio */
+.caixaP.destaque {
+    transform: scale(1.05);
+    border: 2px solid #6f45b9;
+    position: relative;
+}
+
+.caixaP.destaque:hover {
+    transform: scale(1.05) translateY(-10px);
+}
+
+/*  Cabeçalho ou titulo dos Planos e preço */
+
+/* estilizando a cor de fundo e texto, centralizando o texto e inserindo espaçamento */
+.plano-header {
+    background-image: url(/img/pagina/banner_plano.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+/* estilizando o tamanho do texto e a margem inferior */
+.plano-header h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+/* estilizando o tamanho do texto e colocando em negrito */
+.preco {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+/* estilizando o tamnaho do texto */
+.preco span {
+    font-size: 1rem;
+    font-weight: normal;
+}
+
+/* --------------- caracteristicas --------------------- */
+
+/* inserido o espaçamento vertical */
+.listaCaracteristica {
+    padding: 30px;
+}
+
+/* inserindo a margem inferior do li e removendo o ponto atrás do li */
+.listaCaracteristica ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+/* inserindo o espaçamento vertical e colocando cor branca na borda inferior da lista */
+.listaCaracteristica ul li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+/* inserindo a cor no icone e ajustando a margem do icone á direita */
+.listaCaracteristica ul li i.fa-check {
+    color: #4CAF50;
+    margin-right: 10px;
+}
+
+/* inserindo a cor no icone e ajustando a margem do icone á direita */
+.listaCaracteristica ul li i.fa-times {
+    color: #ff0000;
+    margin-right: 10px;
+}
+
+/* Estilizando o botão da caixa plano, diplay em bloco, margem horizontal e margem inferior e centralizando o texto */
+.caixaP .botão {
+    display: block;
+    margin: 0 30px 30px;
+    text-align: center;
+}
+
+/* ============================================== mercado ================================= */
+/* O container que segura todos os cards */
+.row {
+    display: flex;          /* Ativa o modo lado a lado */
+    flex-wrap: wrap;       /* Se não couber na linha, pula para a de baixo */
+    justify-content: center; /* Centraliza os itens na tela */
+    gap: 20px;             /* Espaço entre os produtos */
+    padding: 20px 0;
+    width: 100%;
+}
+
+/* Substituindo o col-sm-3 (que agora é 1/4 da tela no desktop) */
+.col-sm-3 {
+    flex: 0 0 calc(25% - 20px); /* Ocupa 25% da largura menos o espaço do gap */
+    min-width: 250px;           /* Não deixa o card ficar pequeno demais */
+    max-width: 300px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+/* Efeito de zoom ao passar o mouse no card */
+.col-sm-3:hover {
+    transform: translateY(-5px);
+}
+
+/* Estilização do Card de Produto */
+.card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Imagem do Produto */
+.card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: contain; /* Garante que a foto não fique achatada */
+    background-color: #f8fafc;
+    padding: 10px;
+}
+
+/* Corpo do Card */
+.card-body {
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-grow: 1;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    color: #1e1b4b; /* Roxo Escuro */
+    margin-bottom: 10px;
+    height: 45px;
+    overflow: hidden;
+}
+
+/* Botão/Link de Carrinho */
+.card-body a {
+    display: block;
+    margin-top: 15px;
+    padding: 5px;
+    background-color: #ea580c; /* Laranja Espaço Fit */
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s;
+    font-size: 15pt;
+}
+
+.card-body a:hover {
+    background-color: #c2410c;
+}
+
+/* Responsividade para Celular */
+@media (max-width: 768px) {
+    .col-sm-3 {
+        flex: 0 0 calc(50% - 20px); /* 2 produtos por linha no tablet */
+    }
+}
+
+@media (max-width: 480px) {
+    .col-sm-3 {
+        flex: 0 0 100%; /* 1 produto por linha no celular */
+    }
+}
+
+/* ============================================= Detalhes ============================================= */
+
+
+
+/* ========================================== Instrutores ========================================== */
+/* inserindo cor de fundo na seção de instrutores */
+.instrutores {
+    background-color: #f1f1f1;
+}
+
+/* inserindo o efeito grid */
+.instrutores-grid {
+    display: grid;
+    /* Display grid dividi as div's em caixas */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 30px;
+}
+
+/* ---------- caixas ---------------- */
+/* estilizando a caixa */
+.caixaI {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.caixaI:hover {
+    transform: translateY(-10px);
+}
+
+/* -------imagem do instrutor ------- */
+/* inserindo o tamanho da área da imagem - largura e altura */
+.instrutor-img {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.instrutor-img1 {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    background-image: url(/img/pagina/perso1.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: all 0.5s ease-in-out;
+}
+
+.instrutor-img1:hover{
+    background-image: url(/img/pagina/perso1_ativi.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.instrutor-img2 {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    background-image: url(/img/pagina/perso4.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: all 0.5s ease-in-out;
+}
+
+.instrutor-img2:hover{
+    background-image: url(/img/pagina/perso4_ativi.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.instrutor-img3 {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    background-image: url(/img/pagina/perso3.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: all 0.5s ease-in-out;
+}
+
+.instrutor-img3:hover{
+    background-image: url(/img/pagina/perso3_ativi.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.instrutor-img4 {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    background-image: url(/img/pagina/perso2.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    transition: all 0.5s ease-in-out;
+}
+
+.instrutor-img4:hover{
+    background-image: url(/img/pagina/perso2_ativi.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+/* inserindo o tamnho da imagem */
+/* mesmo efeito que o background-size:cover ou seja object-fit=se adequa ao tamanho da caixa */
+.instrutor-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+/* efeito */
+.caixaI:hover .instrutor-img img {
+    transform: scale(1.1);
+}
+
+/* estilizando o titulo ou o nome como o tamanho, margem vertical e inferior, cor do texto */
+.caixaI h3 {
+    font-size: 1.5rem;
+    margin: 20px 0 5px;
+    color: #000000;
+}
+
+/* estilizando a cor do texto e a margem inferior */
+.caixaI p {
+    color: #808080;
+    margin-bottom: 15px;
+}
+
+/* ------ icones sociais ------- */
+
+/* organizando com flex */
+.social {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+/* Ajustando tamanho, cor de fundo e a margem */
+.social a {
+    width: 40px;
+    height: 40px;
+    background-color: #f1f1f1;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+    color: #333;
+    transition: all 0.3s;
+}
+
+/* efeito de mudar cor de fundo */
+.social a:hover {
+    background-color: #6f45b9;
+    color: white;
+}
+
+
+/* ========================================== Contato ========================================== */
+/* corpo de contato-info e formulario, sendo dividido em caixas, ou seja, duas caixas */
+.contato-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* e o contato-info irá dividir as caixaC */
+.contato-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* inserindo espaçamento vertical, centralizando texto e cor de fundo  */
+.caixaC {
+    text-align: center;
+    padding: 60px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* inserindo a cor no icone */
+.caixaC i {
+    font-size: 2rem;
+    color: #6f45b9;
+    margin-bottom: 15px;
+}
+
+/* estilizando o tamando do texto, cor e margem inferior */
+.caixaC h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+/* cor do texto */
+.caixaC p {
+    color: #808080;
+}
+
+/* --------- formulário ------------- */
+/* inserindo cor de fundo, espaçamento */
+.formulario {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* margem inferior do campo */
+.campo {
+    margin-bottom: 20px;
+}
+
+/* estilizando o tamando, espaçamento e a borda dos campos */
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+/* inserindo cor nas bordas quando acessa o campo e 
+o efeito focus para interagir com o tecla table trocando o campo  */
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #6f45b9;
+    outline: none;
+}
+
+/* ========================================== Rodapé ou Footer========================================== */
+/* inserindo cor de fundo, cor do texto e espaçamento vertical para o corpo todo do footer */
+footer {
+    background-color: black;
+    color: white;
+    padding: 70px 0 0;
+}
+
+/* inserindo o grid para dividir as caixas de informação do rodapé */
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* ------- caixas ------------- */
+
+
+/* Adicionando a imagem da logo */
+.footer-logo {
+    background-image: url(1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+    margin-bottom: 15px;
+    width: 100%;
+    height: 100px;
+}
+
+/* estilizando os titulos da caixa link, social e boletim informativo */
+.footer-links h3,
+.footer-social h3,
+.footer-newsletter h3 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* removendo o ponto atrás do li da caixa de links */
+.footer-links ul {
+    list-style: none;
+}
+
+/* ajustando a margem inferior da lista de links */
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+/* estilizando os links */
+.footer-links ul li a {
+    color: #aaa;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+/* ao passar o mouse muda a cor dos links */
+.footer-links ul li a:hover {
+    color: #FF6B00;
+}
+
+/* utilizado para organizar os icones sociais blocos */
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+/* estilizando tamanho, cor de fundo dos icones */
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    background-color: #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+/* ao passar o mouse muda a cor dos icones */
+.social-icons a:hover {
+    background-color: #FF6B00;
+}
+
+/* estilizando a cor do texto e a margem inferior do boletim informativo */
+.footer-newsletter p {
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+/*  utilizando a tag form para organizar o input de e-mail e o button */
+.footer-newsletter form {
+    display: flex;
+}
+
+/* Ajustando o input de e-mail */
+.footer-newsletter input {
+    flex: 1;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+}
+
+/* Ajustando e estilizando o botão */
+.footer-newsletter button {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* ao passar o mouse muda a cor de fundo */
+.footer-newsletter button:hover {
+    background-color: #FF6B00;
+}
+
+/* ----------- area a parte dos direitos reservado ---------- */
+/*  cor do texto, borda superior e espaçamento */
+.footer-bottom {
+    text-align: center;
+    padding: 20px 0;
+    border-top: 1px solid #444;
+}
+
+/* cor do texto e tamanho */
+.footer-bottom p {
+    color: #aaa;
+    font-size: 0.9rem;
+}
+
+
+
+/* ================================================================ */
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+
+
+
+
+
+/* =============================== responsividade =============================== */
+
+/* Responsividade */
+/* São as Dimenss */
+
+@media (min-width: 1300px) {
+    .container {
+        max-width: 1250px;
+    }
+
+    /* Ajuste no Grid de Serviços e Unidades (3 colunas bem distribuídas) */
+    .servicos-grid, .unidades-grid, .planos-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    /* Aumentar um pouco a fonte do título da Home para preencher o espaço */
+    .homeTexto h2 {
+        font-size: 3.5rem;
+    }
+    
+    .homeTexto h3 {
+        font-size: 2rem;
+    }
+
+    .homeTexto a{
+        margin-top: 100px;
+        margin-left: -380px
+    }
+
+    .contato-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+} 
+
+@media (max-width: 1200px) {
+    /* 1. Ajuste do Header (O Ponto Chave) */
+    header {
+        height: auto; /* Deixa o header crescer conforme o conteúdo */
+        padding: 15px 0; /* Espaçamento interno fixo em vez de vh */
+    }
+
+    .logo {
+        height: auto; /* Remove os 20vh que esticam a logo */
+        top: 0; /* Reseta o -50px que tira a logo do alinhamento */
+        width: 180px; /* Define um tamanho fixo menor para a logo nesta tela */
+        align-items: center;
+        justify-content: center;
+    }
+
+    .menu-logo {
+        gap: 20px; /* Reduz o gap excessivo */
+        justify-content: space-around; /* Distribui melhor os itens */
+    }
+
+    /* 2. Flexibilidade do Container */
+    .container {
+        min-width: auto; 
+        width: 95%;
+    }
+
+    nav ul li {
+        margin-left: 15px;
+    }
+
+    nav ul li a {
+        font-size: 0.9rem; /* Diminui levemente a fonte para caber */
+    }
+
+    /* 3. Correção da Seção Home */
+    .home {
+        padding-top: 180px; /* Ajusta o padding para compensar o header fixo */
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .homeTexto h2, 
+    .homeTexto h3, 
+    .homeTexto p, 
+    .homeTexto a {
+        margin-left: 0; 
+        text-align: center;
+    }
+
+    .homeTexto {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+
+    /* 4. Ajustes de Grids */
+    .servicos-grid, 
+    .unidades-grid, 
+    .planos-grid {
+        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    /* 5. Perfil do Usuário */
+    .content {
+        margin-top: 20px; /* Garante que o conteúdo não suba demais no perfil */
+    }
+}
+
+/* Caso extremo: 250px */
+@media (max-width: 250px) {
+    .seçãoTitulo h2 {
+        font-size: 1.2rem;
+    }
+    
+    .botão {
+        padding: 8px 15px;
+        font-size: 0.8rem;
+    }
+}
